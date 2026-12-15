@@ -1,0 +1,26 @@
+{
+    "abstract": "Machine learning and artificial intelligence conferences such as NeurIPS and ICML now regularly receive tens of thousands of submissions, posing significant challenges to maintaining the quality and consistency of the peer review process. This challenge is particularly acute for best paper awards, which are an important part of the peer review process, yet whose selection has increasingly become a subject of debate in recent years. In this paper, we introduce an author-assisted mechanism to facilitate the selection of best paper awards. Our method employs the Isotonic Mechanism for eliciting authors' assessments of their own submissions in the form of a ranking, which is subsequently utilized to adjust the raw review scores for optimal estimation of the submissions' ground-truth quality. We demonstrate that authors are incentivized to report truthfully when their utility is a convex additive function of the adjusted scores. To connect the theory to practice,   we validate this convexity assumption  using publicly accessible review data of ICLR from 2019 to 2023 and NeurIPS from 2021 to 2023 for a canonical observable utility, defined as the expected number of an author's nominated papers selected for best paper awards.  Crucially, in the special case where an author has a single quota---that is, may nominate only one paper---we prove that truthfulness holds even when the utility function is merely nondecreasing and additive. This finding represents a substantial relaxation of the assumptions required in prior work. For practical implementation, we extend our mechanism to accommodate the common scenario of overlapping authorship. Finally, simulation results demonstrate that our mechanism significantly improves the quality of papers selected for awards.",
+    "authors": [
+        "Garrett G. Wen",
+        "Buxin Su",
+        "Natalie Collina",
+        "Zhun Deng",
+        "Weijie Su"
+    ],
+    "emails": [
+        "gang.wen@yale.edu",
+        "subuxin@sas.upenn.edu",
+        "ncollina@seas.upenn.edu",
+        "zhundeng@cs.unc.edu",
+        "suw@wharton.upenn.edu"
+    ],
+    "id": "26-0182",
+    "issue": 265,
+    "pages": [
+        1,
+        42
+    ],
+    "title": "Recommending Best Paper Awards for ML/AI Conferences via the Isotonic Mechanism",
+    "volume": 27,
+    "year": 2026
+}

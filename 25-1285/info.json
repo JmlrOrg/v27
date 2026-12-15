@@ -1,0 +1,26 @@
+{
+    "abstract": "Recent advances have established the identifiability of a directed acyclic graph (DAG) under additive noise models (ANMs), spurring the development of various causal discovery methods. However, most existing methods make restrictive model assumptions, rely heavily on general independence tests, or require substantial computation. To address these limitations, we propose a sequential procedure to orient undirected edges in a completed partially DAG (CPDAG), representing an equivalence class of DAGs, by leveraging a pairwise additive noise model (PANM) to identify their causal directions. We prove that this procedure can recover the true causal DAG under certain identifiability conditions. Building on this result, we develop a novel constraint-based algorithm for learning causal DAGs under nonlinear ANMs. Given an estimated CPDAG, we sort undirected edges by their adherence to the PANM, which defines an evaluation order of the edges. To determine the edge direction, we devise a statistical test that compares the log-likelihood values, evaluated with respect to the competing directions, of a subgraph containing only the candidate nodes and their identified parents in the partial DAG. We further establish the structural learning consistency of our algorithm in the large-sample limit. Extensive experiments on synthetic and real-world data sets demonstrate that our method is computationally efficient, robust to model misspecification, and consistently outperforms many existing nonlinear DAG learning methods.",
+    "authors": [
+        "Stella Huang",
+        "Qing Zhou"
+    ],
+    "emails": [
+        "stellahyh@g.ucla.edu",
+        "zhou@stat.ucla.edu"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/stehuang/snoe.git"
+        ]
+    ],
+    "id": "25-1285",
+    "issue": 260,
+    "pages": [
+        1,
+        59
+    ],
+    "title": "Nonlinear Causal Discovery through a Sequential Edge Orientation Approach",
+    "volume": 27,
+    "year": 2026
+}

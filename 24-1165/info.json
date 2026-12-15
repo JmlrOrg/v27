@@ -1,0 +1,30 @@
+{
+    "abstract": "Bayesian inference is often implemented using approximations, which can yield interval estimates that are too narrow, not fully capturing the uncertainty in the posterior distribution. We address the question of how to adjust these approximate posteriors so that they appropriately capture uncertainty. We introduce two methods that extend simulation-based calibration checking (SBC) to widen approximate posterior uncertainty intervals to aim for marginal calibration. We demonstrate these methods in several experimental settings, and we discuss the challenge of calibration using posterior draws and also its use in hierarchical models.",
+    "authors": [
+        "Tiffany (Tianhui) Cai",
+        "Philip Greengard",
+        "Ben Goodrich",
+        "Andrew Gelman"
+    ],
+    "emails": [
+        "tiffany.cai@columbia.edu",
+        "pgreengard@flatironinstitute.org",
+        "benjamin.goodrich@columbia.edu",
+        "gelman@stat.columbia.edu"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/tc2718/apc"
+        ]
+    ],
+    "id": "24-1165",
+    "issue": 258,
+    "pages": [
+        1,
+        21
+    ],
+    "title": "Approximate Posterior Calibration",
+    "volume": 27,
+    "year": 2026
+}

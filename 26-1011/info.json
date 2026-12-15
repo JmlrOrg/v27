@@ -1,0 +1,22 @@
+{
+    "abstract": "This paper develops a prediction-powered inference (PPI) framework for quantile regression by integrating convolution smoothing techniques and post-prediction inference. Within this framework, we propose a principled,  data-adaptive weighting  hierarchy (general-weighting, diagonal-weighting and scalar-weighting)  to leverage single or multiple machine learning (ML) predictions of unknown quality for valid statistical inference. Under mild regularity conditions, the proposed PPI estimators are asymptotically normal without assumptions on the quality of the predictions. A unified minimization criterion based on the trace of the asymptotic covariance matrix is proposed to derive the optimal weighting schemes.\tBy plugging in consistently estimated optimal weights, the resulting PPI estimators enjoy both safety and adaptivity. To address the finite-sample instability of weighting matrix estimation, we further propose ridge-regularization and sparsity-regularization methods. Extensive numerical experiments under both synthetic and highly realistic ML prediction settings, together with a real-data application, demonstrate the favorable performance of the proposed PPI estimators in terms of finite-sample efficiency and computational stability.",
+    "authors": [
+        "Jialei Yu",
+        "Junhao Shan",
+        "Lei Wang"
+    ],
+    "emails": [
+        "18845765430@163.com",
+        "shan_junhao@126.com",
+        "lwangstat@nankai.edu.cn"
+    ],
+    "id": "26-1011",
+    "issue": 266,
+    "pages": [
+        1,
+        49
+    ],
+    "title": "Optimal multiple-prediction-powered inference for convolution-smoothed quantile regression",
+    "volume": 27,
+    "year": 2026
+}

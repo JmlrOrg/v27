@@ -1,0 +1,30 @@
+{
+    "abstract": "This paper proposes a novel parameter selection strategy for kernel-based gradient descent (KGD) algorithms, integrating bias\u2013variance analysis with the splitting method. We introduce empirical effective dimension to quantify iteration increments in KGD, deriving an adaptive parameter selection strategy that is implementable. Theoretical verifications are provided within the framework of learning theory. Using the recently developed integral operator approach, we rigorously demonstrate that KGD, equipped with the proposed adaptive parameter selection strategy, achieves the optimal generalization error bound and adapts effectively to different kernels, target functions, and error metrics. Consequently, this strategy showcases significant advantages over existing parameter selection methods for KGD.",
+    "authors": [
+        "Xiaotong Liu",
+        "Yunwen Lei",
+        "Xiangyu Chang",
+        "Shao-Bo Lin"
+    ],
+    "emails": [
+        "ariesoomoon@gmail.com",
+        "leiyw@hku.hk",
+        "xiangyuchang@gmail.com",
+        "sblin1983@gmail.com"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/Ariesoomoon/HSS_experiments"
+        ]
+    ],
+    "id": "25-2120",
+    "issue": 262,
+    "pages": [
+        1,
+        45
+    ],
+    "title": "Beyond Cross-Validation: Adaptive Parameter Selection  for  Kernel-Based Gradient Descent",
+    "volume": 27,
+    "year": 2026
+}

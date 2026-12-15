@@ -1,0 +1,24 @@
+{
+    "abstract": "Manifold learning is a central task in modern statistics and data science. Many datasets (cells, documents, images, molecules) can be represented as point clouds embedded in a high dimensional ambient space, however the degrees of freedom intrinsic to the data are usually far fewer than the number of ambient dimensions. The task of detecting a latent manifold along which the data are embedded is a prerequisite for a wide family of downstream analyses. Real-world datasets are subject to noisy observations and sampling, so that distilling information about the underlying manifold is a major challenge. We propose a method for manifold learning that utilises a symmetric version of optimal transport with a quadratic regularisation that constructs a sparse and adaptive affinity matrix, that can be interpreted as a generalisation of the bistochastic kernel normalisation. Under a first order approximation of the potentials, we prove that the resulting kernel is consistent with a Laplace-type operator in the continuous limit, establish robustness to heteroskedastic noise and exhibit these results in numerical experiments. We identify a highly efficient computational scheme for computing this optimal transport for discrete data and demonstrate that it outperforms competing methods in a set of examples.",
+    "authors": [
+        "Stephen Zhang",
+        "Gilles Mordant",
+        "Tetsuya Matsumoto",
+        "Geoffrey Schiebinger"
+    ],
+    "emails": [
+        "syz@syz.id.au",
+        "mordantgilles@gmail.com",
+        "tmats@math.ubc.ca",
+        "geoff@math.ubc.ca"
+    ],
+    "id": "23-1079",
+    "issue": 257,
+    "pages": [
+        1,
+        50
+    ],
+    "title": "Manifold Learning with Sparse Regularised Optimal Transport",
+    "volume": 27,
+    "year": 2026
+}
