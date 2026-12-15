@@ -1,0 +1,30 @@
+{
+    "abstract": "We consider optimization for data-driven decision-making under uncertainty within a sample average approximation-based modelling paradigm, where samples are generated from a stationary stochastic process with the stationary distribution being the unknown true distribution. Given the data generation procedure that includes ergodic Markov chains and various types of autoregressive processes, we demonstrate that sample average approximation retains optimality with these correlated training samples. In particular, we derive conditions on the considered data-generating process, under which solutions of sample average approximations retain asymptotic optimality and enjoy finite-sample performance guarantees. While the sample average approximations obtained are tractable, learning the resulting surrogate optimizations can be computationally burdensome. To circumvent the numerical difficulty, we then propose a stochastic operator-splitting scheme, referring to a stochastic Krasnosel'skii\u2013Mann iteration, that is easy to implement and highly parallelizable in solving sample average approximation with complicated forms of the objective function. We establish convergence rates and finite-sample error bounds for the iterates. More importantly, the proposed computational scheme has implications for several stochastic optimization paradigms and is suitable for parametric, non-parametric, and semi-parametric learning tasks.",
+    "authors": [
+        "Bo Pan",
+        "Yafei Wang",
+        "Xiaotian Chang",
+        "Matthew Pietrosanu",
+        "Ting Li",
+        "Bei Jiang",
+        "Linglong Kong"
+    ],
+    "emails": [
+        "pan1@ualberta.ca",
+        "yafei2@ualberta.ca",
+        "xchang4@ualberta.ca",
+        "pietrosa@ualberta.ca",
+        "liting@sustech.edu.cn",
+        "bei1@ualberta.ca",
+        "lkong@ualberta.ca"
+    ],
+    "id": "23-1100",
+    "issue": 268,
+    "pages": [
+        1,
+        57
+    ],
+    "title": "Data-Driven Stochastic Optimization with Dependent Data: Multiple Optimality Guarantees and Tractability",
+    "volume": 27,
+    "year": 2026
+}

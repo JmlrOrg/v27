@@ -1,0 +1,20 @@
+{
+    "abstract": "The universal approximation property uniformly with respect to weakly compact families of measures is established for several classes of neural networks. To that end, we prove that these neural networks are dense in Orlicz spaces, thereby extending classical universal approximation theorems even beyond the traditional $L^p$-setting. The covered classes of neural networks include widely used architectures like feedforward neural networks with non-polynomial activation functions, deep narrow networks with ReLU activation functions and functional input neural networks.",
+    "authors": [
+        "Mihriban Ceylan",
+        "David J. Pr{{\\\"o}}mel"
+    ],
+    "emails": [
+        "mihriban.ceylan@uni-mannheim.de",
+        "proemel@uni-mannheim.de"
+    ],
+    "id": "25-2564",
+    "issue": 269,
+    "pages": [
+        1,
+        28
+    ],
+    "title": "Distributionally Robust Approximation Property of Neural Networks",
+    "volume": 27,
+    "year": 2026
+}
