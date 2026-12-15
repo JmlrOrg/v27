@@ -1,0 +1,30 @@
+{
+    "abstract": "We study implicit score matching-based diffusion models (ISM-Diffusion) for learning probability distributions. While implicit score matching has long been overlooked due to computational costs since it was first proposed in Hyv{{\\\"a}}rinen (2005), it can be implemented with enhanced computational efficiency in diffusion models. We use rectified power unit (RePU)-activated neural networks to approximate the score function and its derivatives involved in the objective function. We derive a new score approximation result using deep RePU neural networks. One novelty of this result is that we establish Lipschitz continuity of the score approximation in both spatial and temporal variables. Moreover, we establish a non-asymptotic error bound for score estimation, which coincides with the minimax rate of nonparametric regression in the first-order Sobolev space. We also conduct error analysis for the distribution estimator of ISM-Diffusion in terms of total variation distance. To the best of our knowledge, our work is the first to provide an error analysis of implicit score matching-based diffusion models using RePU-activated neural networks. Simulation studies provide empirical evidence for the effectiveness of ISM-Diffusion and its relative stability at small early stopping times in the considered settings.",
+    "authors": [
+        "Chenghao Li",
+        "Yuanyuan Lin",
+        "Yiqun Xiao",
+        "Xingqiu Zhao"
+    ],
+    "emails": [
+        "chenghaoli@link.cuhk.edu.hk",
+        "ylin@sta.cuhk.edu.hk",
+        "yqxiao@link.cuhk.edu.hk",
+        "xingqiu.zhao@polyu.edu.hk"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/Li-Chenqhao/ISM-Diffusion"
+        ]
+    ],
+    "id": "25-2159",
+    "issue": 250,
+    "pages": [
+        1,
+        119
+    ],
+    "title": "An Error Analysis of Implicit Score Matching-based Diffusion Models",
+    "volume": 27,
+    "year": 2026
+}

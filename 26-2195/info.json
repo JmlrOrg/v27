@@ -1,0 +1,22 @@
+{
+    "abstract": "Online policy evaluation from streaming data is a central component of reinforcement learning, and the temporal-difference (TD) innovation is widely used as an update signal. This paper formulates an attribution problem within this setting: a large TD innovation may reflect reward drift, a genuine change in the reward mechanism, or reward contamination, an unreliable reward observation caused by outliers or heavy-tailed noise. Prior methods typically focus on one side of this ambiguity: adaptation-oriented methods may overreact to contaminated rewards, whereas robustness-oriented methods may underreact to genuine reward drift. We propose Two-Channel Robust Kalman Temporal-Difference learning (TC-RKTD), an online policy-evaluation method that separates plasticity from robustification through a process-side plasticity channel and a measurement-side Huberized Kalman correction. The process channel adapts to sustained innovation energy, while the measurement channel limits the influence of suspicious individual rewards. Under linear function approximation, we analyze the induced one-step robust recursion and establish covariance control and tracking guarantees. We further derive dynamic-regret bounds for a localized restarted variant. Controlled Markov reward process experiments demonstrate complementary channel responses and gains from combining them under mixed drift and contamination. Fixed-policy MuJoCo value estimation and a contextual decision benchmark further illustrate the method's benefits and tradeoffs in application-oriented settings.",
+    "authors": [
+        "Jiayan Chen",
+        "Weidong Liu",
+        "Xiaojun Mao"
+    ],
+    "emails": [
+        "jiayan87chen@sjtu.edu.cn",
+        "weidongl@sjtu.edu.cn",
+        "maoxj@sjtu.edu.cn"
+    ],
+    "id": "26-2195",
+    "issue": 254,
+    "pages": [
+        1,
+        54
+    ],
+    "title": "Two-Channel Robust Kalman Temporal-Difference Learning under Drift and Contamination",
+    "volume": 27,
+    "year": 2026
+}

@@ -1,0 +1,36 @@
+{
+    "abstract": "Regret minimization is a powerful method for finding Nash equilibria in Normal-Form Games (NFGs) and Extensive-Form Games (EFGs), but it typically guarantees convergence only for the average strategy. However, computing the average strategy requires significant computational resources or introduces additional errors, limiting its practical applicability. The Reward Transformation (RT) framework was introduced to regret minimization to achieve last-iterate convergence through reward function regularization. Its practical performance is sensitive to reference updates, regularization weights, and regret accumulation, which can lead to slow convergence and oscillations. Inspired by previous work, we propose an adaptive RT framework for RT Regret Matching (RTRM), RT Counterfactual Regret Minimization (RTCFR), and their variants. The framework dynamically selects reference strategies, adjusts RT weights to balance exploration and exploitation, and improves regret accumulation through discounting. Our analysis extends RTRM+ to the RTDRM family, proving an $O(T^{-1/2})$ best-iterate strategy-distance bound and last-iterate convergence for fixed regularized NFGs under summable positive-regret discounting. Local RT terms and laminar regret decomposition extend the analysis to EFGs, establishing fixed-subproblem convergence under reach and tree-coupling conditions and convergence of exact reference updates. Experiments on NFGs and EFGs demonstrate substantial improvements in exploitability over the tested baselines.",
+    "authors": [
+        "Hang Ren",
+        "Yulin Wu",
+        "Shuhan Qi",
+        "Jiajia Zhang",
+        "Xiaozhen Sun",
+        "Tianzi Ma",
+        "Xuan Wang"
+    ],
+    "emails": [
+        "renhang@stu.hit.edu.cn",
+        "yulinwu@cs.hitsz.edu.cn",
+        "shuhanqi@cs.hitsz.edu.cn",
+        "zhangjiajia@hit.edu.cn",
+        "22b351013@stu.hit.edu.cn",
+        "tianzima@stu.hit.edu.cn",
+        "wangxuan@cs.hitsz.edu.cn"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/cat1994/ARTCFR"
+        ]
+    ],
+    "id": "24-2008",
+    "issue": 246,
+    "pages": [
+        1,
+        39
+    ],
+    "title": "Efficient Last-Iterate Convergence in Regret Minimization via Adaptive Reward Transformation",
+    "volume": 27,
+    "year": 2026
+}

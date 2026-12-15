@@ -1,0 +1,20 @@
+{
+    "abstract": "In this article we prove that estimator stability, together with a gradient-growth condition on the expected fitted loss, is enough to provide concentration bounds for leave-one-out cross-validation in a general framework. In particular, we provide concentration bounds beyond Lipschitz continuity assumptions on the loss or on the estimator. We obtain our results by relying on random variables with distribution satisfying the logarithmic Sobolev inequality, providing us a relatively rich class of distributions. We illustrate our method by considering several interesting examples, including linear regression, kernel density estimation, and stabilized/truncated estimators such as stabilized kernel regression.",
+    "authors": [
+        "Benny Avelin",
+        "Lauri Viitasaari"
+    ],
+    "emails": [
+        "benny.avelin@math.uu.se",
+        "lauri.viitasaari@aalto.fi"
+    ],
+    "id": "25-2106",
+    "issue": 249,
+    "pages": [
+        1,
+        36
+    ],
+    "title": "Concentration inequalities for leave-one-out cross-validation",
+    "volume": 27,
+    "year": 2026
+}

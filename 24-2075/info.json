@@ -1,0 +1,24 @@
+{
+    "abstract": "This paper establishes, to our knowledge, the first almost sure convergence rate and the first maximal concentration bound with sub-Weibull tails for general contractive stochastic approximation algorithms with Markovian noise. As a corollary, we also obtain convergence rates in $L^p$. Key to our successes is a novel discretization of the mean ODE of stochastic approximation algorithms using intervals with diminishing (instead of constant) length. Applications yield the first almost sure convergence rate for $Q$-learning without count-based learning rates and the first maximal concentration bound for off-policy temporal difference learning, both with Markovian samples.",
+    "authors": [
+        "Xiaochi Qian",
+        "Zixuan Xie",
+        "Xinyu Liu",
+        "Shangtong Zhang"
+    ],
+    "emails": [
+        "xiaochi.joe.qian@gmail.com",
+        "xie.zixuan@email.virginia.edu",
+        "xinyuliu@virginia.edu",
+        "shangtong@virginia.edu"
+    ],
+    "id": "24-2075",
+    "issue": 247,
+    "pages": [
+        1,
+        49
+    ],
+    "title": "Almost Sure Convergence Rates and Concentration of Stochastic Approximation and Reinforcement Learning with Markovian Noise",
+    "volume": 27,
+    "year": 2026
+}

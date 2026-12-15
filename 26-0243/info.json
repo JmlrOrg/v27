@@ -1,0 +1,24 @@
+{
+    "abstract": "Decentralized stochastic optimization algorithms can process large-scale data sets in parallel. Unlike centralized stochastic gradient descent (CSGD), the convergence behavior of decentralized algorithms is influenced by the network sparsity, which amplifies the impact of stochastic noise and data heterogeneity, leading to a longer transient time required to achieve linear speedup. In this paper, we propose a momentum-accelerated decentralized stochastic gradient algorithm, termed Exact-Diffusion with Momentum (EDM), which mitigates the bias induced by data heterogeneity and incorporates momentum techniques to enhance convergence performance. We analyze the convergence properties of the algorithm under both general nonconvex objectives and those satisfying the Polyak-{{\\L}}ojasiewicz (PL) condition. Our theoretical results show that the proposed method can eliminate the effects of data heterogeneity and reduce the additional stochastic variance introduced by decentralization. Specifically, our theory not only matches the optimal upper bounds established for the original algorithm but also explains how momentum, in the decentralized setting, mitigates the impact of network sparsity on stochastic-gradient noise. As a consequence, the transient time is reduced from $\\mathcal{O}(n^3(1-\\lambda)^{-2})$ to $\\mathcal{O}(\\max\\{n^{5/3}(1-\\lambda)^{-4/3}, n(1-\\lambda)^{-2}\\})$ in the nonconvex case, and from $\\widetilde{\\mathcal{O}}(n(1-\\lambda)^{-1})$ to $\\widetilde{\\mathcal{O}}(\\max\\{n^{1/3}(1-\\lambda)^{-2/3}, (1-\\lambda)^{-1}\\})$ under the PL condition. We further validate our theoretical findings through simulation.",
+    "authors": [
+        "Yuchen Hu",
+        "Xi Chen",
+        "Weidong Liu",
+        "Xiaojun Mao"
+    ],
+    "emails": [
+        "huyuchen_stat@sjtu.edu.cn",
+        "xc13@stern.nyu.edu",
+        "weidongl@sjtu.edu.cn",
+        "maoxj@sjtu.edu.cn"
+    ],
+    "id": "26-0243",
+    "issue": 252,
+    "pages": [
+        1,
+        66
+    ],
+    "title": "A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration",
+    "volume": 27,
+    "year": 2026
+}

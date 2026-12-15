@@ -1,0 +1,22 @@
+{
+    "abstract": "Under measurement constraints, obtaining responses for massive datasets can be impractical. Response-free subsampling, while being effective in reducing cost, often sacrifices statistical efficiency.  In practice, multiple surrogate variables are often available and can serve as proxies for the true response.  To exploit this, we propose a multiple-surrogate-assisted distributed (MSAD) subsample estimator that combines information from multiple working models relating surrogates to covariates. We establish consistency and asymptotic normality of the MSAD estimator and show it attains substantially smaller asymptotic variance than estimators that ignore surrogates or rely on a single surrogate. For settings where the covariate dimension exceeds the subsample size, we adopt a decorrelated-score technique to mitigate the impact of slowly-converging nuisance-parameter estimators. We further derive an A-optimal response-free subsampling strategy and present a scalable two-step algorithm for its implementation. Simulations and a real-data example confirm the considerable efficiency gains and practical advantages of the proposed method.",
+    "authors": [
+        "Junhao Shan",
+        "Lei Wang",
+        "Haiying Wang"
+    ],
+    "emails": [
+        "shan_junhao@126.com",
+        "lwangstat@nankai.edu.cn",
+        "haiying.wang@uconn.edu"
+    ],
+    "id": "26-0195",
+    "issue": 251,
+    "pages": [
+        1,
+        52
+    ],
+    "title": "Multiple-surrogate-assisted distributed Poisson subsampling under measurement constraints",
+    "volume": 27,
+    "year": 2026
+}
