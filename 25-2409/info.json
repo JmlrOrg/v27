@@ -1,0 +1,26 @@
+{
+    "abstract": "Incorporating prior knowledge or specifications of input-output relationships into machine learning models has attracted significant attention, as it enhances generalization from limited data and yields conforming outputs. However, most existing approaches use soft constraints by penalizing violations through regularization, which offers no guarantee of constraint satisfaction, especially on inputs far from the training distribution\u2014an essential requirement in safety-critical applications. On the other hand, imposing hard constraints on neural networks may hinder their representational power, adversely affecting performance. To address this, we propose HardNet, a practical framework for constructing neural networks that inherently satisfy hard constraints without sacrificing model capacity. Unlike approaches that modify outputs only at inference time, HardNet enables end-to-end training with hard constraint guarantees, leading to improved performance. To the best of our knowledge, HardNet is the first method that enables efficient and differentiable enforcement of more than one input-dependent inequality constraint. It allows unconstrained optimization of the network parameters using standard algorithms by appending a differentiable closed-form enforcement layer to the network\u2019s output. Furthermore, we show that HardNet retains neural networks\u2019 universal approximation capabilities. We demonstrate its versatility and effectiveness across various applications: learning with piecewise constraints, learning optimization solvers with guaranteed feasibility, and optimizing control policies in safety-critical systems.",
+    "authors": [
+        "Youngjae Min",
+        "Navid Azizan"
+    ],
+    "emails": [
+        "yjm@mit.edu",
+        "azizan@mit.edu"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/azizanlab/hardnet"
+        ]
+    ],
+    "id": "25-2409",
+    "issue": 274,
+    "pages": [
+        1,
+        36
+    ],
+    "title": "HardNet: Hard-Constrained Neural Networks with Universal Approximation Guarantees",
+    "volume": 27,
+    "year": 2026
+}

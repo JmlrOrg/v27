@@ -1,0 +1,24 @@
+{
+    "abstract": "Sparse Tucker tensor models are useful for high-dimensional multiway data, but existing nonconvex methods typically rely on light-tailed assumptions and may be sensitive to the non-identifiability of Tucker factorizations. This paper develops an invariant robust tensor gradient descent method for sparse Tucker estimation when both covariates and noise may be heavy-tailed, and establishes statistical guarantees for heavy-tailed sparse Tucker linear and logistic regression. The key idea is to robustify gradients only after a normalization that removes arbitrary Tucker scalings, and to enforce sparsity using tensor-level mode-wise row scores rather than raw factor rows. As a result, the proposed updates are compatible with equivalent Tucker representations and the induced tensor iterates are invariant to the chosen parameterization. We prove local linear convergence under population curvature and normalized robust gradient stability conditions, with a statistical error floor that avoids artificial Tucker condition-number factors. For Tucker linear regression, we obtain non-asymptotic error bounds under finite-moment covariates and noise; the resulting heavy-tail exponent is shown to be minimax optimal. For Tucker logistic regression, bounded residuals yield a root-$n$ local refinement rate under suitable covariate moment conditions. Simulations and an EEG time--frequency classification example demonstrate the benefits of combining robustness, intrinsic sparsity, and representation-invariant Tucker updates.",
+    "authors": [
+        "Xiaoyu Zhang",
+        "Zhiyun Fan",
+        "Wenyang Zhang",
+        "Di Wang"
+    ],
+    "emails": [
+        "xzhangck@tongji.edu.cn",
+        "fzy2023@sjtu.edu.cn",
+        "wenyangzhang@um.edu.mo",
+        "di.wang@sjtu.edu.cn"
+    ],
+    "id": "26-1938",
+    "issue": 276,
+    "pages": [
+        1,
+        93
+    ],
+    "title": "Invariant Robust Estimation for Sparse Tucker Tensor Models under Heavy-Tailed Distributions",
+    "volume": 27,
+    "year": 2026
+}

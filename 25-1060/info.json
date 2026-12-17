@@ -1,0 +1,26 @@
+{
+    "abstract": "Network interference occurs when treatments assigned to some units affect the outcomes of others. Traditional approaches often assume that the observed network correctly specifies the interference structure. However, in practice, researchers frequently only have access to proxy measurements of the interference network due to limitations in data collection or potential mismatches  between measured networks and actual interference pathways. In this paper, we introduce a framework for estimating causal effects when only proxy networks are available. Our approach leverages a structural causal model that accommodates diverse proxy types, including noisy measurements, multiple data sources, and multilayer networks, and defines causal effects as interventions on population-level treatments. The latent nature of the true interference network poses significant challenges. To overcome them, we develop a Bayesian inference framework. We propose a Block Gibbs sampler with Locally Informed Proposals to update the latent network, thereby efficiently exploring the high-dimensional posterior space composed of both discrete and continuous parameters.  The latent network updates are driven by information from the proxy networks, treatments, and outcomes. We illustrate the performance of our method through numerical experiments, demonstrating its accuracy in recovering causal effects even when only proxies of the interference network are available.",
+    "authors": [
+        "Bar Weinstein",
+        "Daniel Nevo"
+    ],
+    "emails": [
+        "barwein@mail.tau.ac.il",
+        "danielnevo@gmail.com"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/barwein/BayesProxyNets"
+        ]
+    ],
+    "id": "25-1060",
+    "issue": 271,
+    "pages": [
+        1,
+        61
+    ],
+    "title": "Bayesian Estimation of Causal Effects Using Proxies of a Latent Interference Network",
+    "volume": 27,
+    "year": 2026
+}
