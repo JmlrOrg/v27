@@ -1,0 +1,29 @@
+{
+    "abstract": "We introduce cyclinbayes, an open-source R package for discovering linear causal relationships with both acyclic and cyclic structures. The package employs scalable Bayesian approaches with spike-and-slab priors to learn directed acyclic graphs (DAGs) and directed cyclic graphs (DCGs) under non-Gaussian noise. A central feature of cyclinbayes is comprehensive uncertainty quantification, including posterior edge inclusion probabilities, posterior probabilities of network motifs, and posterior probabilities over entire graph structures. Our implementation addresses two limitations in existing software: (1) while methods for linear non-Gaussian DAG learning are available in R and Python, they generally lack proper uncertainty quantification, and (2) reliable implementations for linear non-Gaussian DCGs remain scarce. The package implements computationally efficient hybrid MCMC algorithms that scale to large data sets. Beyond uncertainty quantification, we propose a new decision-theoretic approach to summarize posterior samples of graphs, yielding principled point estimates based on posterior expected loss such as posterior expected structural Hamming distance and structural intervention distance. The package, supplementary material, and a tutorial are available on GitHub at https://github.com/roblee01/cyclinbayes.",
+    "authors": [
+        "Robert Lee",
+        "Raymond K. W. Wong",
+        "Yang Ni"
+    ],
+    "emails": [
+        "robertdylee@tamu.edu",
+        "raywong@tamu.edu",
+        "yangni87@gmail.com"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/roblee01/cyclinbayes"
+        ]
+    ],
+    "id": "26-0709",
+    "issue": 277,
+    "pages": [
+        1,
+        5
+    ],
+    "special_issue": "MLOSS",
+    "title": "cyclinbayes: Bayesian Causal Discovery with Linear Non-Gaussian Directed Acyclic and Cyclic Graphical Models",
+    "volume": 27,
+    "year": 2026
+}

@@ -1,0 +1,22 @@
+{
+    "abstract": "This paper studies decentralized optimization problem, where the local function on each node is an average of a finite set of convex smooth functions with a convex but possibly nonsmooth regularizer.  We propose an efficient stochastic variance reduced first-order proximal method that allows different nodes to establish their stochastic local gradient estimators with different mini-batch sizes per iteration. For the strongly convex objective, we prove our methods enjoy the sharper upper complexity bounds that depend on the global condition numbers, tightening the previous results that only rely on the local ones. We further extend our idea to solve the general convex problem, also achieving the tighter upper complexity bounds that depend on the global smoothness parameters. Moreover, we perform numerical experiments to validate the advantage of proposed methods.",
+    "authors": [
+        "Yuxing Liu",
+        "Lesi Chen",
+        "Luo Luo"
+    ],
+    "emails": [
+        "yuxing6@illinois.edu",
+        "chenlc23@mails.tsinghua.edu.cn",
+        "luoluo@fudan.edu.cn"
+    ],
+    "id": "26-0921",
+    "issue": 278,
+    "pages": [
+        1,
+        67
+    ],
+    "title": "Decentralized Convex Finite-Sum Optimization with Better Smoothness Dependence",
+    "volume": 27,
+    "year": 2026
+}
