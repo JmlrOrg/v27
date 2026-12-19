@@ -1,0 +1,28 @@
+{
+    "abstract": "Estimating causal effects from observational data is challenging due to missing counterfactual outcomes and the potential presence of unmeasured confounding. We propose Augmented Causal Effect Estimation (ACEE), a proxy-assisted framework that leverages conditional diffusion models to generate synthetic counterfactual outcomes for causal effect estimation. ACEE represents latent confounding through estimable proxy variables learned from the observed data and introduces a proxy sufficiency condition under which treatment effects are identified by conditioning on observed covariates and these proxies, thereby relaxing classical ignorability without requiring valid instrumental variables. In the binary treatment setting, ACEE estimates potential-outcome response functions by Monte Carlo averages of diffusion-generated samples, and we further propose a nearest-neighbor residual bias-correction procedure to improve robustness when synthetic outcomes are imperfect. We also extend ACEE to total causal effect estimation in directed acyclic graphs by propagating interventions through a topological ordering using a sequence of nodewise conditional diffusion models. We establish convergence results as the learned conditional generative models approach the true conditional distributions, and show that the bias-corrected estimator remains consistent under weaker fidelity requirements. Empirically, simulations, ablation experiments, and benchmark studies demonstrate that ACEE provides accurate and stable estimates in complex regimes with nonlinear relationships and heteroscedastic noise. An implementation of ACEE is available at https://github.com/Cheems7019/ACEE.",
+    "authors": [
+        "Li Chen",
+        "Xiaotong Shen",
+        "Wei Pan"
+    ],
+    "emails": [
+        "chen7019@umn.edu",
+        "shenx002@umn.edu",
+        "panxx014@umn.edu"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/Cheems7019/ACEE"
+        ]
+    ],
+    "id": "25-0717",
+    "issue": 284,
+    "pages": [
+        1,
+        45
+    ],
+    "title": "Enhancing Causal Effect Estimation with Diffusion-Generated Data",
+    "volume": 27,
+    "year": 2026
+}
