@@ -1,0 +1,32 @@
+{
+    "abstract": "Physically meaningful representations are essential for Earth Observation (EO), yet existing physical models are often simplified and incomplete, leading to discrepancies between simulation and observations that hinder reliable forward model inversion. Common approaches to EO inversion either ignored this incompleteness or relied on case-specific preprocessing. Recent methods use physics-informed autoencoders but depend on auxiliary variables that are difficult to interpret and multiple regularizers that are difficult to balance. We propose Physics-Informed Low-Rank Augmentation (PILA), a framework that augments incomplete physical models using a learnable low-rank residual to improve flexibility, while remaining close to governing physics. We evaluate PILA on two EO inverse problems involving diverse physical processes: forest radiative transfer inversion from optical remote sensing; and volcanic deformation inversion from GNSS displacement data. Across domains, PILA yields more accurate and interpretable physical variables. For forest spectral inversion, it improves species separation and, compared to ground measurements, reduces prediction errors by 40-71% relative to the state-of-the-art. For volcanic deformation, PILA's recovery of variables captures a major inflation event at the Akutan volcano in 2008, and estimates source depth, volume change, and displacement patterns consistent with prior studies that required substantial preprocessing. Finally, we analyse the effects of model rank, observability, and physical priors. Using synthetic data in a controlled setting, we further demonstrate the effectiveness of PILA's low-rank augmentation design, suggesting PILA may offer a general pathway for inverting incomplete physical models beyond Earth Observation.",
+    "authors": [
+        "Yihang She",
+        "Andrew Blake",
+        "Clement Atzberger",
+        "Adriano Gualandi",
+        "Srinivasan Keshav"
+    ],
+    "emails": [
+        "ys611@cam.ac.uk",
+        "ab@ablake.ai",
+        "clement@cyclops.ai",
+        "ag2347@cam.ac.uk",
+        "sk818@cam.ac.uk"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/yihshe/PILA.git"
+        ]
+    ],
+    "id": "25-3154",
+    "issue": 283,
+    "pages": [
+        1,
+        57
+    ],
+    "title": "PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation",
+    "volume": 27,
+    "year": 2026
+}

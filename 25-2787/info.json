@@ -1,0 +1,24 @@
+{
+    "abstract": "In this paper, we  analyze the classical K-means alternating-minimization algorithm, also known as Lloyd's algorithm (Lloyd, 1956), for a mixture of Gaussians in a data-distributed setting that incorporates local steps.  Assuming unlabeled data distributed across multiple machines, we propose an algorithm, LocalKMeans, that performs Lloyd's algorithm in parallel in the machines by running its iterations on local data, synchronizing only every L of such local steps. We characterize the cost of these local iterations against the non-distributed setting, and show that the price paid for the local steps is a higher required signal-to-noise ratio. While local iterations were theoretically studied in the past for gradient-based learning methods, the  analysis of unsupervised learning methods is more involved, owing to the presence of latent variables, e.g. cluster identities, than that of an iterative gradient-based algorithm. To obtain our results, we adapt a virtual iterate method to work with a non-convex, non-smooth objective function, in conjunction with a tight statistical analysis of Lloyd steps. Experimental results on a variety of datasets support our theoretical findings.",
+    "authors": [
+        "Harsh Vardhan",
+        "Heng Zhu",
+        "Avishek Ghosh",
+        "Arya Mazumdar"
+    ],
+    "emails": [
+        "hharshvardhan@ucsd.edu",
+        "hez007@ucsd.edu",
+        "avishek_ghosh@iitb.ac.in",
+        "arya@ucsd.edu"
+    ],
+    "id": "25-2787",
+    "issue": 282,
+    "pages": [
+        1,
+        51
+    ],
+    "title": "LocalKMeans: Convergence of Lloyd\u2019s Algorithm with Distributed Local Iterations",
+    "volume": 27,
+    "year": 2026
+}

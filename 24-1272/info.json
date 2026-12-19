@@ -1,0 +1,22 @@
+{
+    "abstract": "The maximum likelihood estimation is computationally demanding for large datasets, particularly when the likelihood function includes integrals. Subsampling can reduce the computational burden, but it often results in efficiency loss.\tThis paper proposes a moment-assisted subsampling (MAS) method that can improve the estimation efficiency of existing subsampling-based maximum likelihood estimators. The motivation behind this approach stems from the fact that sample moments can be efficiently computed even if the sample size of the whole data set is huge. Through the generalized method of moments, the proposed method incorporates informative sample moments of the whole data.  The MAS estimator can be computed rapidly and is asymptotically normal with an asymptotic variance no larger in Loewner order than that of the corresponding plain estimator without incorporating sample moments of the whole data.  The asymptotic variance of the proposed estimator depends on the specific sample moments incorporated.  We derive the optimal moment that minimizes the resulting asymptotic variance in terms of Loewner order. When an estimated optimal moment is used and $n^2/N\\to\\infty$, both MAS estimators attain the asymptotic efficiency of the whole data-based maximum likelihood estimator under either uniform or nonuniform subsampling, where $n$ and $N$ denote the subsample and whole-data sample sizes, respectively. When the subsample size is small, the MAS estimator still can achieve a faster convergence rate than the plain subsampling estimator, but may not be asymptotically normal. We derive the explicit asymptotic distribution of the MAS estimator and propose an inference procedure tailored to this case. Numerical results demonstrate the promising performance of the proposed method in both estimation and computational efficiency compared with existing subsampling methods.",
+    "authors": [
+        "Miaomiao Su",
+        "Qihua Wang",
+        "Ruoyu Wang"
+    ],
+    "emails": [
+        "smm@amss.ac.cn",
+        "qhwang@amss.ac.cn",
+        "ruoyuwang@mail.tsinghua.edu.cn"
+    ],
+    "id": "24-1272",
+    "issue": 279,
+    "pages": [
+        1,
+        102
+    ],
+    "title": "A Moment-Assisted Approach for Improving Subsampling-Based MLE with Large-Scale Data",
+    "volume": 27,
+    "year": 2026
+}
