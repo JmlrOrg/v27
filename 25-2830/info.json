@@ -1,0 +1,30 @@
+{
+    "abstract": "We establish the first global convergence result of neural networks for two stage least squares (2SLS) approach in nonparametric instrumental variable regression (NPIV). This is achieved by adopting a lifted perspective through mean-field Langevin dynamics (MFLD), unlike standard MFLD, however, our setting of 2SLS entails a bilevel optimization problem in the space of probability measures. To address this challenge, we leverage the penalty gradient approach recently developed for bilevel optimization which formulates bilevel optimization through a value-function penalty objective. This leads to a novel fully first-order algorithm, termed F$^2$BMLD. Apart from the convergence bound, we further provide a generalization bound, revealing an inherent trade-off in the choice of the penalty parameter between optimization and statistical guarantees. Finally, we empirically validate the effectiveness of the proposed method on an offline reinforcement learning benchmark.",
+    "authors": [
+        "Zonghao Chen",
+        "Atsushi Nitanda",
+        "Arthur Gretton",
+        "Taiji Suzuki"
+    ],
+    "emails": [
+        "zonghao.chen.22@ucl.ac.uk",
+        "atsushi_nitanda@cfar.a-star.edu.sg",
+        "arthur.gretton@gmail.com",
+        "taiji@mist.i.u-tokyo.ac.jp"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/hudsonchen/F2BMLD"
+        ]
+    ],
+    "id": "25-2830",
+    "issue": 288,
+    "pages": [
+        1,
+        56
+    ],
+    "title": "Towards a Unified Analysis of Neural Networks in Nonparametric Instrumental Variable Regression: Optimization and Generalization",
+    "volume": 27,
+    "year": 2026
+}

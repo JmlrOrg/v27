@@ -1,0 +1,32 @@
+{
+    "abstract": "Bayesian filtering of partially and noisily observed dynamical systems seeks to infer the evolving conditional distribution of the state of a dynamical system given observations, in an online fashion. This Bayesian filtering distribution is rarely available as a supervised learning target. However, one can often use the forecast model to generate synthetic trajectories, with corresponding synthetic observations. We introduce the proper scoring ensemble filter (PSEF), an ensemble data assimilation method trained using only synthetic trajectories. The analysis step is represented as a permutation-equivariant, transformer-based map. Training is based on strictly proper scoring rules\u2014with the energy score used in our implementation\u2014so that probabilistic accuracy is rewarded over the whole probability distribution. Under a realizability assumption, the population mean-field objective is minimized by the true Bayesian filtering distribution. Our methodology allows the same learned parameters to be shared between different ensemble sizes, subject to an ensemble-dependent fine-tuning. Numerical experiments show that the learned filter accurately approximates challenging filtering distributions, including highly non-Gaussian and multi-modal posteriors, and more accurately estimates the filtering distribution than classical methods, learning-based methods with mean-squared-error objectives, and other nonlinear filters.",
+    "authors": [
+        "Eviatar Bach",
+        "Ricardo Baptista",
+        "Jochen Br{{\\\"o}}cker",
+        "Bohan Chen",
+        "Andrew Stuart"
+    ],
+    "emails": [
+        "eviatarbach@protonmail.com",
+        "r.baptista@utoronto.ca",
+        "j.broecker@reading.ac.uk",
+        "bhchen@caltech.edu",
+        "astuart@caltech.edu"
+    ],
+    "extra_links": [
+        [
+            "code",
+            "https://github.com/wispcarey/Proper-Scoring-Ensemble-Filter"
+        ]
+    ],
+    "id": "26-2087",
+    "issue": 291,
+    "pages": [
+        1,
+        93
+    ],
+    "title": "Learning Probabilistic Filters with Strictly Proper Scoring Rules",
+    "volume": 27,
+    "year": 2026
+}

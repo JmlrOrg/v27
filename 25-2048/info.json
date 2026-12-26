@@ -1,0 +1,24 @@
+{
+    "abstract": "Expected improvement (EI) is one of the most widely used acquisition functions in Bayesian optimization (BO). Despite its proven empirical success in applications, the cumulative regret upper bound of EI remains an open question. In this paper, we analyze the classic noisy Gaussian process expected improvement (GP-EI) algorithm. We consider the Bayesian setting, where the objective is a sample from a GP. Three commonly used incumbents, namely the best posterior mean incumbent (BPMI), the best sampled posterior mean incumbent (BSPMI), and the best observation incumbent (BOI) are considered as the choices of the current best value in GP-EI. We present for the first time the cumulative regret upper bounds of GP-EI with BPMI and BSPMI. Importantly, we show that in both cases, GP-EI is a no-regret algorithm for both squared exponential (SE) and Mat{{\\'e}}rn kernels. Further, we show that GP-EI with BOI achieves a sublinear cumulative regret upper bound or a fast converging noisy simple regret bound, under respective conditions, for SE and Mat{{\\'e}}rn kernels. Our results provide theoretical guidance to the choice of incumbent when practitioners apply GP-EI in the noisy setting. Experiments are conducted to validate our findings.",
+    "authors": [
+        "Jingyi Wang",
+        "Haowei Wang",
+        "Szu Hui Ng",
+        "Cosmin G. Petra"
+    ],
+    "emails": [
+        "wang125@llnl.gov",
+        "haowei_wang@u.nus.edu",
+        "isensh@nus.edu.sg",
+        "petra1@llnl.gov"
+    ],
+    "id": "25-2048",
+    "issue": 286,
+    "pages": [
+        1,
+        65
+    ],
+    "title": "Bayesian Optimization with Expected Improvement: No Regret and the Choice of Incumbent",
+    "volume": 27,
+    "year": 2026
+}

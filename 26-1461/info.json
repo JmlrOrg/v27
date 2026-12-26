@@ -1,0 +1,18 @@
+{
+    "abstract": "We study predictors on multisets of at most n points in [0, 1]\u1d48, ordered by injective coordinatewise matching. We ask when a fixed continuous invariant encoder guarantees that every coordinatewise nondecreasing readout respects matching and that continuous nondecreasing readouts uniformly approximate every continuous matching-isotone score. Both properties hold exactly when the encoder preserves and reflects matching. No finite-dimensional encoder does so for d, n \u2265 2. For each target and tolerance, however, finitely many summed nonnegative monotone point tests suffice. Hall\u2019s theorem identifies the shortages of distinct partners that these tests detect. Interpolating Hall counts on a grid gives explicit feature and readout sizes and bounds the error by the target\u2019s within-cardinality modulus of continuity. For scalar items, padded sorting attains the minimum continuous width n, while finitely many summed nondecreasing point tests fail to encode matching even on pairs. In all five scheduling batches, learning the point tests reduced prediction error on larger machine pools compared with freezing them. Deep Sets attained lower mean error. The certified network respected every tested upgrade and insertion, although it predicted gains even for redundant additions.",
+    "authors": [
+        "Jih-Jeng Huang"
+    ],
+    "emails": [
+        "jjhuang@scu.edu.tw"
+    ],
+    "id": "26-1461",
+    "issue": 290,
+    "pages": [
+        1,
+        32
+    ],
+    "title": "Certified Monotone Set Learning via Order-Reflecting Invariant Representations",
+    "volume": 27,
+    "year": 2026
+}
